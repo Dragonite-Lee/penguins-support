@@ -1,0 +1,4 @@
+:root{color-scheme:light}body{margin:0;background:#dcf0f1;color:#3a2a2c;font:16px/28px -apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:680px;margin:24px auto;padding:24px;background:#fff7e6;border-radius:16px}h1{font-size:28px;line-height:36px}h2{font-size:18px;margin:32px 0 8px}
+nav{display:flex;flex-wrap:wrap;gap:8px 16px}a{color:#a32c4b}table{width:100%;border-collapse:collapse;font-size:14px;line-height:24px}td,th{border:1px solid #d8c9a8;padding:8px;text-align:left;vertical-align:top}footer,.meta{color:#76625a;font-size:14px}hr{border:0;border-top:1px solid #d8c9a8;margin:48px 0}img{width:80px;border-radius:16px}
+@media(max-width:712px){main{margin:0;border-radius:0}}
